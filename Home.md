@@ -1,5 +1,7 @@
 A codebase to study graphics programming, rendering, modeling, post-processing, shading etc. techniques.
 
+![AureoLab-Editor-2021-10-08-00-51-22](https://user-images.githubusercontent.com/6636020/136502095-e7ee4b5e-d337-489e-8832-85a68ed8d94e.gif)
+
 # Features
 
 * AureoLab engine with an app wrapper to create client apps that statically link to it.
