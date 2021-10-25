@@ -1,16 +1,18 @@
 A codebase to study graphics programming, rendering, modeling, post-processing, shading etc. techniques.
 
 * 2021-10-25
-* highlighting hovered object with wireframe overlay
-* highlighting selected object with a yellow outline
+    * highlighting hovered object with wireframe overlay
+    * highlighting selected object with a yellow outline
+
 ![AureoLab Editor 2021-10-25 02-56-30](https://user-images.githubusercontent.com/6636020/138650706-43f57465-5406-4b56-86af-d8db31f6cc78.gif)
 
 
 * 2021-10-08
-* display hovered object's name
-* Click to select object
-* ImGuizmo manipulation of selected object
-* Normal, UV, Depth debug visualizations
+    * display hovered object's name
+    * Click to select object
+    * ImGuizmo manipulation of selected object
+    * Normal, UV, Depth debug visualizations
+
 ![AureoLab-Editor-2021-10-08-00-51-22](https://user-images.githubusercontent.com/6636020/136502095-e7ee4b5e-d337-489e-8832-85a68ed8d94e.gif)
 
 # Features
