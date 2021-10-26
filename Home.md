@@ -3,6 +3,9 @@ A codebase to study graphics programming, rendering, modeling, post-processing, 
 * 2021-10-25
     * highlighting hovered object with wireframe overlay
     * highlighting selected object with a yellow outline
+    * Phong shading
+    * Basic material system (ambient, diffuse, specular, shininess) per `MeshRenderer`
+    * Multiple lights (point or directional)
 
 ![AureoLab Editor 2021-10-25 02-56-30](https://user-images.githubusercontent.com/6636020/138650706-43f57465-5406-4b56-86af-d8db31f6cc78.gif)
 
